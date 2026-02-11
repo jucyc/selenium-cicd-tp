@@ -20,3 +20,4 @@ break;
 }
 document.getElementById('result').textContent = `Résultat: ${result}`;
 });
+/* DFHbjfchnsj*/
